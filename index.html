@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+
+
+
+  <div class="remote">
+
+    <!-- شاشة العرض -->
+    <div class="screen">
+      <div class="screen-top">
+        <span>❄</span>
+        <span id="stateText">FAN AUTO</span>
+      </div>
+
+      <div class="temp"><span id="tempText">25°C</span></div>
+
+      <div class="time" id="speedText">🕒 11:05</div>
+    </div>
+
+    <!-- أزرار دائرية -->
+    <div class="circle-buttons">
+      <button>OK</button>
+      <button class="power" onclick="toggleFan()">⏻</button>
+      <button>🕒</button>
+    </div>
+
+    <!-- + - -->
+    <div class="plus-minus">
+      <button onclick="decreseTempratera()">-</button>
+      <button onclick="incresetempratera()" >+</button>
+    </div>
+
+    <!-- أزرار مستطيلة -->
+    <div class="buttons">
+      <button onclick="changeSpeed()">FAN</button>
+      <button>MODE</button>
+      <button>CLOCK</button>
+      <button>TIMER</button>
+
+      <button>BLOW</button>
+      <button>AUTO</button>
+      <button>LIGHT</button>
+
+      <button>TEMP</button>
+      <button>TURBO</button>
+      <button>SLEEP</button>
+    </div>
+
+  </div>
+
+<a href="./q8.html">سوال التامن</a>
+
+<script src="./index.js"></script>
+
+</body>
+</html>
